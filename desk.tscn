@@ -1,0 +1,136 @@
+[gd_scene format=3 uid="uid://ctj8lfw8y0wgg"]
+
+[ext_resource type="Texture2D" uid="uid://y478tlr1jnk7" path="res://icons/txt.png" id="1_ep8l3"]
+[ext_resource type="Script" uid="uid://2ysh4boa1xqm" path="res://button.gd" id="2_t5y75"]
+[ext_resource type="Script" uid="uid://bx5l1slj3pi6v" path="res://button_3.gd" id="3_se7ci"]
+[ext_resource type="Script" uid="uid://ra5uvtgbxphc" path="res://button_21.gd" id="3_tm3w8"]
+[ext_resource type="Script" uid="uid://b0njm34nwb2xg" path="res://button_4.gd" id="5_r8wvv"]
+[ext_resource type="Script" uid="uid://imp2hkv2d46c" path="res://button_5.gd" id="6_lrwc4"]
+[ext_resource type="Script" uid="uid://dcbhy4ucc1iq1" path="res://button_6.gd" id="7_yh53x"]
+[ext_resource type="Script" uid="uid://0kx0f3blq51o" path="res://button_7.gd" id="8_vf3xh"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_vf3xh"]
+font_color = Color(0, 0, 0, 1)
+
+[node name="Node2D" type="Node2D" unique_id=1705347780]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1764774327]
+offset_right = 801.0
+offset_bottom = 600.0
+color = Color(1, 1, 0.85490197, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1672370350]
+offset_left = 32.0
+offset_top = 488.0
+offset_right = 133.0
+offset_bottom = 585.0
+color = Color(0, 0, 0, 1)
+
+[node name="Txt" type="Sprite2D" parent="." unique_id=24999262]
+position = Vector2(82.5, 536.5)
+scale = Vector2(1.453125, 1.390625)
+texture = ExtResource("1_ep8l3")
+
+[node name="Button" type="Button" parent="." unique_id=1204597393]
+offset_left = 32.0
+offset_top = 488.0
+offset_right = 133.0
+offset_bottom = 585.0
+text = "  "
+flat = true
+script = ExtResource("2_t5y75")
+
+[node name="Button2" type="Button" parent="." unique_id=1189614813]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Shutdown..."
+script = ExtResource("3_tm3w8")
+
+[node name="Button3" type="Button" parent="." unique_id=771643461]
+offset_top = 31.0
+offset_right = 210.0
+offset_bottom = 63.0
+text = "Reboot"
+script = ExtResource("3_se7ci")
+
+[node name="Button4" type="Button" parent="." unique_id=1146051802]
+offset_left = 209.0
+offset_right = 437.0
+offset_bottom = 32.0
+text = "BBS Editor"
+script = ExtResource("5_r8wvv")
+
+[node name="Button5" type="Button" parent="." unique_id=326634269]
+offset_left = 209.0
+offset_top = 31.0
+offset_right = 437.0
+offset_bottom = 63.0
+text = "Calculator"
+script = ExtResource("6_lrwc4")
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1508900232]
+offset_left = 171.0
+offset_top = 488.0
+offset_right = 272.0
+offset_bottom = 585.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="ColorRect3" unique_id=57450615]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 100.0
+offset_bottom = 96.0
+
+[node name="ColorRect" type="ColorRect" parent="ColorRect3" unique_id=64317102]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 42.0
+offset_right = 55.0
+offset_bottom = 82.0
+scale = Vector2(1.7573254, 1)
+color = Color(0.7307556, 0.6437898, 0.47086096, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="ColorRect3" unique_id=1955798479]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 29.0
+offset_right = 55.0
+offset_bottom = 69.0
+scale = Vector2(0.972695, 0.59723514)
+color = Color(0.7307556, 0.6437898, 0.47086096, 1)
+
+[node name="Label" type="Label" parent="ColorRect3" unique_id=1865937654]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 6.0
+offset_right = 96.0
+offset_bottom = 30.0
+scale = Vector2(0.9940601, 0.87336993)
+text = "Files"
+label_settings = SubResource("LabelSettings_vf3xh")
+
+[node name="Button6" type="Button" parent="." unique_id=140962199]
+offset_left = 171.0
+offset_top = 488.0
+offset_right = 272.0
+offset_bottom = 585.0
+text = "  "
+flat = true
+script = ExtResource("7_yh53x")
+
+[node name="Button7" type="Button" parent="." unique_id=2011545597]
+offset_left = 437.0
+offset_right = 610.0
+offset_bottom = 32.0
+text = "Cube Jump"
+script = ExtResource("8_vf3xh")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="Button2" to="Button2" method="_on_pressed"]
+[connection signal="pressed" from="Button3" to="Button3" method="_on_pressed"]
+[connection signal="pressed" from="Button4" to="Button" method="_on_button_4_pressed"]
+[connection signal="pressed" from="Button4" to="Button4" method="_on_pressed"]
+[connection signal="pressed" from="Button5" to="Button5" method="_on_pressed"]
+[connection signal="pressed" from="Button6" to="Button6" method="_on_pressed"]
+[connection signal="pressed" from="Button7" to="Button7" method="_on_pressed"]

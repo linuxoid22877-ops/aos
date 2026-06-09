@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://dg380g1mb3fps"]
+
+[ext_resource type="Script" uid="uid://drhy4iapgpkcw" path="res://button2.gd" id="1_0epdx"]
+[ext_resource type="Script" uid="uid://c74pie61jsf4i" path="res://save.gd" id="2_x53u3"]
+[ext_resource type="Script" uid="uid://ktigqo1r6gl6" path="res://button_2.gd" id="3_eskqg"]
+
+[node name="Node2D" type="Node2D" unique_id=902233918]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2038011302]
+offset_right = 801.0
+offset_bottom = 600.0
+color = Color(1, 1, 0.85490197, 1)
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=2121019957]
+offset_left = 555.0
+offset_top = 1.0
+offset_right = 798.0
+offset_bottom = 33.0
+text = "example.txt"
+placeholder_text = "example.txt"
+
+[node name="TextEdit" type="TextEdit" parent="." unique_id=218956126]
+offset_right = 539.0
+offset_bottom = 595.0
+
+[node name="Button" type="Button" parent="TextEdit" unique_id=1161240203]
+layout_mode = 0
+offset_left = 624.0
+offset_top = 152.0
+offset_right = 706.0
+offset_bottom = 184.0
+text = "Quit"
+script = ExtResource("1_0epdx")
+
+[node name="Button" type="Button" parent="." unique_id=1473199756]
+offset_left = 624.0
+offset_top = 80.0
+offset_right = 706.0
+offset_bottom = 116.0
+text = "Save"
+script = ExtResource("2_x53u3")
+
+[node name="Button2" type="Button" parent="." unique_id=335892034]
+offset_left = 624.0
+offset_top = 116.0
+offset_right = 706.0
+offset_bottom = 152.0
+text = "Load"
+script = ExtResource("3_eskqg")
+
+[connection signal="pressed" from="TextEdit/Button" to="TextEdit/Button" method="_on_pressed"]
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="Button2" to="Button2" method="_on_pressed"]

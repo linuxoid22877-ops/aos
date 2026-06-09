@@ -1,0 +1,112 @@
+[gd_scene format=3 uid="uid://ceobbnurocwwq"]
+
+[ext_resource type="Script" uid="uid://cq4no6n6pi3he" path="res://windows/calculator.gd" id="1_a4yrx"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_a4yrx"]
+font_size = 25
+
+[node name="Control" type="Control" unique_id=93839152]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_a4yrx")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1384857403]
+layout_mode = 0
+offset_left = -0.99869007
+offset_top = 32.5518
+offset_right = 228.08093
+offset_bottom = 248.43983
+rotation = 0.0029229627
+color = Color(1, 1, 0.69803923, 1)
+
+[node name="Button" type="Button" parent="." unique_id=1654676324]
+layout_mode = 0
+offset_top = 1.0
+offset_right = 228.0
+offset_bottom = 33.0
+text = "Calculator"
+alignment = 2
+
+[node name="Button2" type="Button" parent="." unique_id=119327955]
+layout_mode = 0
+offset_right = 32.0
+offset_bottom = 32.0
+text = "X"
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=1343278551]
+layout_mode = 0
+offset_left = 137.0
+offset_top = 55.0
+offset_right = 218.125
+offset_bottom = 87.0
+text = "1"
+placeholder_text = "Y"
+
+[node name="LineEdit2" type="LineEdit" parent="." unique_id=215962657]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 55.0
+offset_right = 91.125
+offset_bottom = 87.0
+text = "1"
+placeholder_text = "X"
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1296679956]
+layout_mode = 0
+offset_left = 23.0
+offset_top = 186.0
+offset_right = 195.0
+offset_bottom = 226.0
+color = Color(0.46726847, 0.4046434, 0.27488047, 1)
+
+[node name="result" type="Label" parent="." unique_id=1288933467]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 186.0
+offset_right = 195.0
+offset_bottom = 226.0
+text = "Result"
+label_settings = SubResource("LabelSettings_a4yrx")
+
+[node name="act" type="Control" parent="." unique_id=1986142740]
+anchors_preset = 0
+
+[node name="mul" type="Button" parent="act" unique_id=1235322790]
+layout_mode = 0
+offset_left = 75.0
+offset_top = 119.0
+offset_right = 102.0
+offset_bottom = 151.0
+text = "X"
+
+[node name="plus" type="Button" parent="act" unique_id=2011446999]
+layout_mode = 0
+offset_left = 123.0
+offset_top = 119.0
+offset_right = 150.0
+offset_bottom = 151.0
+text = "+"
+
+[node name="div" type="Button" parent="act" unique_id=290633606]
+layout_mode = 0
+offset_left = 99.0
+offset_top = 88.0
+offset_right = 126.0
+offset_bottom = 120.0
+text = "/"
+
+[node name="min" type="Button" parent="act" unique_id=1421514714]
+layout_mode = 0
+offset_left = 99.0
+offset_top = 150.0
+offset_right = 126.0
+offset_bottom = 182.0
+text = "-
+"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://buaagv4upgs36"]
+
+[ext_resource type="Script" uid="uid://drhy4iapgpkcw" path="res://button2.gd" id="1_7cl0m"]
+[ext_resource type="Script" uid="uid://bvl0qjn5gac8t" path="res://color_rect.gd" id="2_cvmt0"]
+[ext_resource type="Script" uid="uid://b8ytpjpgnnvi2" path="res://rich_text_label_2.gd" id="3_302lp"]
+
+[node name="ColorRect" type="ColorRect" unique_id=120788825]
+offset_right = 801.0
+offset_bottom = 600.0
+color = Color(1, 1, 0.85490197, 1)
+
+[node name="Button" type="Button" parent="." unique_id=501277900]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 568.0
+offset_right = 251.0
+offset_bottom = 600.0
+text = "Quit"
+script = ExtResource("1_7cl0m")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1947677651]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 252.0
+offset_bottom = 565.0
+color = Color(0.8, 0.7882353, 0.6156863, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1103471519]
+layout_mode = 0
+offset_left = 272.0
+offset_top = 12.0
+offset_right = 508.0
+offset_bottom = 563.0
+color = Color(0.8, 0.7882353, 0.6156863, 1)
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=1199261064]
+layout_mode = 0
+offset_left = 526.0
+offset_top = 14.0
+offset_right = 783.0
+offset_bottom = 46.0
+placeholder_text = "Go to dir..."
+caret_blink = true
+caret_blink_interval = 2.82
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=960351651]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 13.0
+offset_right = 253.0
+offset_bottom = 565.0
+bbcode_enabled = true
+text = "Files"
+script = ExtResource("2_cvmt0")
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=1988219344]
+layout_mode = 0
+offset_left = 270.0
+offset_top = 13.0
+offset_right = 508.0
+offset_bottom = 565.0
+bbcode_enabled = true
+text = "Dirs"
+script = ExtResource("3_302lp")
+
+[node name="Button2" type="Button" parent="." unique_id=2018884684]
+layout_mode = 0
+offset_left = 525.0
+offset_top = 44.0
+offset_right = 783.0
+offset_bottom = 76.0
+text = "Go!"
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="Button2" to="RichTextLabel" method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button2" to="RichTextLabel2" method="_on_button_2_pressed"]
